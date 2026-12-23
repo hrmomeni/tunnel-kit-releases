@@ -6,6 +6,15 @@
         <description>Tunnel Kit updates</description>
         <language>en</language>
         <item>
+            <title>Tunnel Kit 2.13.7</title>
+            <pubDate>Wed, 23 Dec 2026 08:03:33 GMT</pubDate>
+            <sparkle:version>110</sparkle:version>
+            <sparkle:shortVersionString>2.13.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Works with OpenVPN Connect 3.9 again: no more &quot;helper has stopped&quot; that Fix it cannot fix. Live VPN numbers are back, and the VPN&#x27;s own tunnel is no longer mistaken for another VPN.</p>]]></description>
+            <enclosure url="https://github.com/hrmomeni/tunnel-kit-releases/releases/download/v2.13.7/TunnelKit-2.13.7.dmg" length="7771641" type="application/octet-stream" sparkle:edSignature="rQw8AsacqkKFvHHZcD7dzrc/VjClWWlej/yCILOLpjG3vIErn3b4dKSrmocyvWufSuO4wDAG5yamIatZ8dAkBw=="/>
+        </item>
+        <item>
             <title>Tunnel Kit 2.13.6</title>
             <pubDate>Fri, 27 Nov 2026 11:13:58 GMT</pubDate>
             <sparkle:version>109</sparkle:version>
